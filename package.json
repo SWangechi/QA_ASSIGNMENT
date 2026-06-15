@@ -1,0 +1,16 @@
+{
+  "name": "qa_assignment",
+  "version": "1.0.0",
+  "description": "Jest Unit Testing Assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage",
+    "test:watch": "jest --watchAll"
+  },
+  "author": "Stella Gituire",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
